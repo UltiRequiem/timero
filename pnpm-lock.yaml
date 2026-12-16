@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@ultirequiem/timezones':
-        specifier: ^2.0.7
-        version: 2.0.7
+        specifier: ^2.0.8
+        version: 2.0.8
       copy-to-clipboard:
         specifier: ^4.0.2
         version: 4.0.2
@@ -561,8 +561,8 @@ packages:
     resolution: {integrity: sha512-NB0xjblgmJ6xakkuwdbXTzW2243s/sFW/q9ID9iMSreYp0bhfTMLpg3rbi57CATWG7NnS1nM0UO8PzHEiJ4xcw==}
     engines: {node: '>=20'}
 
-  '@ultirequiem/timezones@2.0.7':
-    resolution: {integrity: sha512-k8vb7UIMyX9tDxXJD2QlnsE+gmaRQq9z17RU5oObrlUjdrFDkvbrmNdTH7Ni9itHh5tIIJUVud/K0Z40WhEdIQ==}
+  '@ultirequiem/timezones@2.0.8':
+    resolution: {integrity: sha512-1beWXeYn5aduyjornCt8bPSEIOkmv6zt2kNk5l/vwuvrs+/wNIar4SUt52QUYRdkrEIyFRR6Pg4mbwxD6zcC8Q==}
     engines: {node: '>=20'}
 
   '@vitest/coverage-v8@5.0.5':
@@ -1128,7 +1128,7 @@ snapshots:
     dependencies:
       '@ultirequiem/stable-fn': 1.0.2
 
-  '@ultirequiem/timezones@2.0.7':
+  '@ultirequiem/timezones@2.0.8':
     dependencies:
       '@ultirequiem/random-item': 2.0.2
 
